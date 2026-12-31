@@ -1,0 +1,6 @@
+{
+  "name": "Liaison Transfert — Bahamas & Haïti",
+  "description": "Plateforme professionnelle de transfert d'argent international entre les Bahamas (BSD) et Haïti (HTG) en mode TEST, avec gestion des rôles, agences, conformité KYC/AML, trésorerie et reçus officiels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
