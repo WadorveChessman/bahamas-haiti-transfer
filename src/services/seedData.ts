@@ -3,7 +3,8 @@ import {
   TransferStatus,
   UserRole,
 } from '../types';
-import { APP_MEDIA, LEAD_DEVELOPER } from '../config/constants';
+import { LEAD_DEVELOPER } from '../config/constants';
+import { APP_MEDIA } from '../config/media';
 
 export function createInitialTestState(): PlatformState {
   const now = new Date('2026-12-31T12:00:00Z');

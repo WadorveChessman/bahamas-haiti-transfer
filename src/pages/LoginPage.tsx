@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { ArrowRightLeft, Lock, ShieldCheck } from 'lucide-react';
 import { useApp } from '../contexts/AppContext';
-import { APP_MEDIA, LEAD_DEVELOPER } from '../config/constants';
+import { LEAD_DEVELOPER } from '../config/constants';
+import { APP_MEDIA } from '../config/media';
 import { PWAInstallButton } from '../components/PWAInstallButton';
 
 export const LoginPage: React.FC = () => {
